@@ -1,5 +1,11 @@
 # Changelog
 
+## [v0.1.5](https://github.com/monitoring-forge/mackerel-plugin-linux-usage/compare/v0.1.4...v0.1.5) - 2026-12-29
+
+- fix: support immutable releases by @kazeburo in https://github.com/monitoring-forge/mackerel-plugin-linux-usage/pull/47
+- ci: attest release archives by @kazeburo in https://github.com/monitoring-forge/mackerel-plugin-linux-usage/pull/49
+- ci: bump actions/create-github-app-token from 3.4.0 to 3.5.0 in the dependencies group by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-linux-usage/pull/46
+
 ## [v0.1.4](https://github.com/monitoring-forge/mackerel-plugin-linux-usage/compare/v0.1.3...v0.1.4) - 2026-12-25
 
 - Sync files with `monitoring-forge/github-common` by @monitoring-forge-files-sync-action[bot] in https://github.com/monitoring-forge/mackerel-plugin-linux-usage/pull/25
