@@ -1,5 +1,10 @@
 # Changelog
 
+## [v0.1.6](https://github.com/monitoring-forge/mackerel-plugin-linux-usage/compare/v0.1.5...v0.1.6) - 2027-01-02
+
+- ci: bump Songmu/tagpr from 1.22.0 to 1.22.1 in the tagpr group by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-linux-usage/pull/51
+- Sync files with `monitoring-forge/github-common` by @monitoring-forge-files-sync-action[bot] in https://github.com/monitoring-forge/mackerel-plugin-linux-usage/pull/50
+
 ## [v0.1.5](https://github.com/monitoring-forge/mackerel-plugin-linux-usage/compare/v0.1.4...v0.1.5) - 2026-12-29
 
 - fix: support immutable releases by @kazeburo in https://github.com/monitoring-forge/mackerel-plugin-linux-usage/pull/47
